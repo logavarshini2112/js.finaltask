@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Quiz App</title>
+  <script src="task5.js"></script>
+  <link rel="stylesheet" href="index.css">
+
+  <style>
+    body {
+     font-family: Arial, sans-serif; 
+     background:#f4f4f4;
+     margin:0;
+     padding:0; 
+    }
+    input, button, select {
+     width:100%; 
+     margin:10px 0;
+    padding:8px;
+    border-radius:5px;
+    border:1px solid #ccc;
+     }
+
+    button {
+       background:peru;
+        color:white; 
+        cursor:pointer;
+       }
+    button:hover { 
+      background:wheat;
+     }
+    </style>
+
+</head>
+<body class="content">
+
+  <h2>Mini Quiz App</h2>
+
+  <!-- Registration Section -->
+  <div class="container" id="registerSection">
+    <h3>Register</h3>
+    <input type="text" id="name" placeholder="Enter your name">
+    <input type="email" id="email" placeholder="Enter your email">
+    <input type="number" id="age" placeholder="Enter your age">
+    <button onclick="registerUser()">Register</button>
+    <p class="error" id="errorMsg"></p>
+  </div>
+
+  <!-- Quiz Section -->
+  <div class="container" id="quizSection">
+    <h3>Quiz</h3>
+    <form id="quizForm">
+      <div class="question">
+        <p>1.The Study of Fruit is Called?</p>
+        <input type="radio" name="q1" value="Pomology">Pomology<br>
+        <input type="radio" name="q1" value="Ornithology">Ornithology<br>
+        <input type="radio" name="q1" value="Anthropology">Anthropology<br>
+      </div>
+
+      <div class="question">
+        <p>2.World Environment Day is observed on:</p>
+        <input type="radio" name="q2" value="5 June">5 June<br>
+        <input type="radio" name="q2" value="April 10"> April 10<br>
+        <input type="radio" name="q2" value="December 13">December 13<br>
+      </div>
+
+      <div class="question">
+        <p>3.What is the Old name of Mumbai?</p>
+        <input type="radio" name="q3" value="Cheenai">Chennai<br>
+        <input type="radio" name="q3" value="Singapore">Singapore<br>
+        <input type="radio" name="q3" value="Bombay">Bombay<br>
+      </div>
+
+      <button type="button" onclick="submitQuiz()">Submit Answers</button>
+    </form>
+  </div>
+
+  <!-- Result Section -->
+  <div class="container" id="resultSection">
+    <h3>Results</h3>
+    <p id="scoreDisplay"></p>
+    <p id="gradeDisplay"></p>
+    <p id="timeDisplay"></p>
+    <h4>JSON Data:</h4>
+    <pre id="jsonDisplay"></pre>
+  </div>
+  </body>
+  </html>

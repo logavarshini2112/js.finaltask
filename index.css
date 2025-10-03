@@ -1,0 +1,49 @@
+.content{
+background-image: url("OIP.webp");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-color: aqua;
+  width: 400px;
+  padding: 20px;
+  margin: 40px auto 0 auto;
+  border: 3px solid wheat;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  text-align: center;
+
+
+}
+.container{
+  border-radius: 100px;
+}
+
+.container {
+  width:320px;
+  margin:20px auto;
+  background:whitesmoke;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.2);
+  }
+
+    input, button, select { width:100%; margin:10px 0; padding:8px; border-radius:5px; border:1px solid #ccc;}
+    button { background:peru;cursor:pointer;}
+    button:hover { background:#45a049; }
+    .error {
+       color:red;
+       font-size:14px; 
+      }
+    .question { 
+      margin:15px 0; 
+    }
+
+    #quizSection, #resultSection { 
+      display:none;
+     }
+
+    pre { background:#eee;
+      padding:10px;
+      border-radius:5px; 
+      font-size:14px; 
+    }
+  
